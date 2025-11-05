@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Project\\CSAppComment(040814)\\Comment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|h:\\project\\csappcomment(040814)\\comment\\commentapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|solutionrelative:commentapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 528,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Program.cs",
+              "RelativeDocumentMoniker": "CommentApp\\Program.cs",
+              "ToolTip": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Program.cs",
+              "RelativeToolTip": "CommentApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T09:22:36.657Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 303,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

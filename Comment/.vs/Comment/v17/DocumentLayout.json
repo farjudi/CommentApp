@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Project\\CSAppComment(040814)\\Comment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|h:\\project\\csappcomment(040814)\\comment\\commentapp\\utilities\\treehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|solutionrelative:commentapp\\utilities\\treehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|h:\\project\\csappcomment(040814)\\comment\\commentapp\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|solutionrelative:commentapp\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|h:\\project\\csappcomment(040814)\\comment\\commentapp\\repositories\\inmemorycommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|solutionrelative:commentapp\\repositories\\inmemorycommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|h:\\project\\csappcomment(040814)\\comment\\commentapp\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|solutionrelative:commentapp\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|h:\\project\\csappcomment(040814)\\comment\\commentapp\\repositories\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|solutionrelative:commentapp\\repositories\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|h:\\project\\csappcomment(040814)\\comment\\commentapp\\services\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|solutionrelative:commentapp\\services\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|h:\\project\\csappcomment(040814)\\comment\\commentapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5042E8-8987-4565-BE4F-FFE80F2CF7EF}|CommentApp\\CommentApp.csproj|solutionrelative:commentapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 528,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TreeHelper.cs",
+              "DocumentMoniker": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Utilities\\TreeHelper.cs",
+              "RelativeDocumentMoniker": "CommentApp\\Utilities\\TreeHelper.cs",
+              "ToolTip": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Utilities\\TreeHelper.cs",
+              "RelativeToolTip": "CommentApp\\Utilities\\TreeHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwBcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:15:34.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InMemoryCommentRepository.cs",
+              "DocumentMoniker": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Repositories\\InMemoryCommentRepository.cs",
+              "RelativeDocumentMoniker": "CommentApp\\Repositories\\InMemoryCommentRepository.cs",
+              "ToolTip": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Repositories\\InMemoryCommentRepository.cs",
+              "RelativeToolTip": "CommentApp\\Repositories\\InMemoryCommentRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwDYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:59:14.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICommentRepository.cs",
+              "DocumentMoniker": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Repositories\\ICommentRepository.cs",
+              "RelativeDocumentMoniker": "CommentApp\\Repositories\\ICommentRepository.cs",
+              "ToolTip": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Repositories\\ICommentRepository.cs",
+              "RelativeToolTip": "CommentApp\\Repositories\\ICommentRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:58:55.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CommentService.cs",
+              "DocumentMoniker": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Services\\CommentService.cs",
+              "RelativeDocumentMoniker": "CommentApp\\Services\\CommentService.cs",
+              "ToolTip": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Services\\CommentService.cs",
+              "RelativeToolTip": "CommentApp\\Services\\CommentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:47:30.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICommentService.cs",
+              "DocumentMoniker": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Services\\ICommentService.cs",
+              "RelativeDocumentMoniker": "CommentApp\\Services\\ICommentService.cs",
+              "ToolTip": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Services\\ICommentService.cs",
+              "RelativeToolTip": "CommentApp\\Services\\ICommentService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:47:17.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "CommentApp\\Models\\Comment.cs",
+              "ToolTip": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Models\\Comment.cs",
+              "RelativeToolTip": "CommentApp\\Models\\Comment.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwB8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T09:37:32.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Program.cs",
+              "RelativeDocumentMoniker": "CommentApp\\Program.cs",
+              "ToolTip": "H:\\Project\\CSAppComment(040814)\\Comment\\CommentApp\\Program.cs",
+              "RelativeToolTip": "CommentApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T09:22:36.657Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 303,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
